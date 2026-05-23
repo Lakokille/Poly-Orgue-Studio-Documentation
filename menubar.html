@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Barre de menu - PolyOrgue Studio Documentation</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Barre de menu";
+        var mkdocs_page_input_path = "menubar.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="index.html" class="icon icon-home"> PolyOrgue Studio Documentation
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="index.html">Accueil</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Barre de menu</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#fichier">📁 Fichier</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#nouveau-projet">Nouveau projet</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#ouvrir-un-projet">Ouvrir un projet...</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#sauvegarder-le-projet">Sauvegarder le projet</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#sauvegarder-sous">Sauvegarder sous...</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#parametres">Paramètres...</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#quitter">Quitter</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#edition">Édition</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#annuler">Annuler</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#retablir">Rétablir</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#instrument">Instrument</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#connecter-linstrument">🔌 Connecter l'instrument</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#bibliotheque-dinstruments">Bibliothèque d'instruments</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#parametres-de-linstrument">Paramètres de l'instrument</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#musique">Musique</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#controles-de-lecture">Contrôles de lecture</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#mode-dexecution">Mode d'exécution</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#editer">Éditer</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#vues">Vues</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#panneau-gauche-controles-sonores">Panneau Gauche (Contrôles sonores)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#panneau-milieu-visualisation">Panneau Milieu (Visualisation)</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#panneau-droit-configuration">Panneau Droit (Configuration)</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#aide">Aide</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#documentation">Documentation</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#a-propos-de-polyorguestudio">À propos de PolyOrgueStudio</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="leftpanel.html">Panneau de gauche</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="middlepanel.html">Panneau du milieu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="rightpanel.html">Panneau de droite</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="expertdoc.html">Documentation supplémentaire</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="about.html">À propos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="changelog.html">Journal de modifications</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">PolyOrgue Studio Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Barre de menu</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="la-barre-de-menu">La Barre de Menu</h1>
+<p>La barre de menu, située tout en haut de la fenêtre de <strong>PolyOrgueStudio</strong>, est votre point d'entrée principal pour gérer vos fichiers, configurer votre instrument et modifier la façon dont vous interagissez avec la musique.</p>
+<p>Voici le détail de chaque menu et de ses actions.</p>
+<hr />
+<h2 id="fichier">📁 Fichier</h2>
+<p>Le menu Fichier est le centre de contrôle de vos projets globaux et des réglages généraux du logiciel. </p>
+<h3 id="nouveau-projet">Nouveau projet</h3>
+<p>Réinitialise l'espace de travail pour commencer une création à partir de zéro.</p>
+<p>Tout les panneaux seront réinitialisés après cette action. </p>
+<p>Assurez-vous d'avoir sauvegardé votre travail en cours avant d'utiliser cette action.</p>
+<p><strong>Raccourci clavier :</strong> <code>Ctrl + N</code></p>
+<h3 id="ouvrir-un-projet">Ouvrir un projet...</h3>
+<p>Permet de charger un projet complet précédemment sauvegardé sur votre ordinateur. </p>
+<p><strong>Raccourci clavier :</strong> <code>Ctrl + O</code></p>
+<h3 id="sauvegarder-le-projet">Sauvegarder le projet</h3>
+<p>Enregistre rapidement les modifications de votre projet actuel. Si c'est un nouveau projet, le logiciel vous demandera où créer le fichier et vous devrez définir un emplacement.</p>
+<p><strong>Raccourci clavier :</strong> <code>Ctrl + S</code></p>
+<h3 id="sauvegarder-sous">Sauvegarder sous...</h3>
+<p>Permet d'enregistrer une copie de votre projet actuel sous un nouveau nom ou à un emplacement différent. </p>
+<p><strong>Raccourci clavier :</strong> <code>Ctrl + Shift + S</code></p>
+<h3 id="parametres">Paramètres...</h3>
+<p>Ouvre la <a href="Widgets/settingwindow.html">fenêtre de configuration globale</a> de PolyOrgueStudio.</p>
+<p>Plus d'informations sont disponibles dans la partie détaillée de cette fenêtre (lien cliquable ci-dessus).</p>
+<h3 id="quitter">Quitter</h3>
+<p>Ferme le logiciel. Pensez à sauvegarder avant de cliquer</p>
+<p><strong>Raccourci clavier :</strong> <code>Ctrl + Q</code></p>
+<hr />
+<h2 id="edition">Édition</h2>
+<p>Le menu Édition regroupe les outils de manipulation de vos actions récentes au sein du projet. </p>
+<div class="admonition danger">
+<p class="admonition-title">Fonctionnalités en cours de développement</p>
+<p>Les options de ce menu sont actuellement en phase <strong>Beta</strong>. Il est possible que le logiciel ne réagisse pas exactement comme prévu ou que certaines actions complexes ne soient pas encore prises en compte. Nous vous recommandons de sauvegarder régulièrement votre projet.</p>
+</div>
+<h3 id="annuler">Annuler</h3>
+<p>Permet de revenir en arrière sur votre dernière action (modification d'une note, changement de paramètre, etc.). </p>
+<p><strong>Raccourci clavier :</strong> <code>Ctrl + Z</code></p>
+<h3 id="retablir">Rétablir</h3>
+<p>Réapplique la dernière action qui a été annulée. </p>
+<p><strong>Raccourci clavier :</strong> <code>Ctrl + Y</code></p>
+<hr />
+<h2 id="instrument">Instrument</h2>
+<p>Ce menu gère la communication entre le logiciel et votre matériel physique, il vous donne également accès aux instruments.</p>
+<h3 id="connecter-linstrument">🔌 Connecter l'instrument</h3>
+<p>Lance la procédure de connexion à votre appareil. Cette action se déroule en deux temps pour vous simplifier la vie :</p>
+<p>1. <strong>Détection automatique :</strong> Le logiciel cherche intelligemment si un instrument reconnu est branché en USB. Si c'est le cas, la connexion est établie instantanément de manière transparente.</p>
+<p>2. <strong>Choix manuel :</strong> Si la détection échoue (appareil non reconnu ou port occupé par un autre logiciel), une fenêtre contextuelle apparaît pour vous laisser choisir manuellement le bon port de communication dans une liste déroulante.</p>
+<div class="admonition tip">
+<p class="admonition-title">Indicateur de connexion</p>
+<p>Vous n'êtes pas sûr que votre instrument soit bien reconnu ? Regardez la barre d'état tout en bas de la fenêtre : une pastille colorée vous indique en temps réel si le matériel est <strong>Connecté</strong> (Vert) ou <strong>Déconnecté</strong> (Rouge).</p>
+</div>
+<h3 id="bibliotheque-dinstruments">Bibliothèque d'instruments</h3>
+<p>PolyOrgueStudio n'est pas limité à une seule sonorité. Ce menu vous permet de naviguer parmi les différents instruments disponibles sur logiciel ainsi que de créer vos instruments si vous le souhaitez. </p>
+<p>C'est ici que vous choisissez l'instrument qui sera appliqué au moteur sonore lors de la lecture.</p>
+<ul>
+<li>Pour apprendre à gérer vos sons, consultez la <a href="Widgets/instrumentlibrary.html">Documentation de la Bibliothèque</a>.</li>
+</ul>
+<h3 id="parametres-de-linstrument">Paramètres de l'instrument</h3>
+<p>Cette section permet d'accéder aux réglages de l'instrument sélectionné.</p>
+<ul>
+<li>Plus de détails sont disponibles sur la page <a href="Widgets/InstrumentSetting.html">Configuration de l'Instrument</a>.</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">Information</p>
+<p>Le choix de l'instrument utilisé est sauvegardé directement dans votre fichier projet (<code>.json</code>). Ainsi, lorsque vous partagez ou rouvrez un projet ou une musique, PolyOrgueStudio chargera automatiquement le bon instrument pour garantir l'expérience d'écoute souhaitée.</p>
+</div>
+<hr />
+<h2 id="musique">Musique</h2>
+<p>Le menu Musique contient les commandes de contrôle de la partition et définit la manière dont le logiciel réagit à votre jeu.</p>
+<h3 id="controles-de-lecture">Contrôles de lecture</h3>
+<p>Ces actions permettent de piloter le défilement de la partition :</p>
+<ul>
+<li><strong>Lire / Pause :</strong> Lance ou suspend le défilement de la musique.</li>
+<li><strong>Arrêter :</strong> Stoppe la lecture et replace la partition au tout début.</li>
+<li><strong>Pré-écoute :</strong> Permet d'écouter le morceau via le moteur sonore du logiciel sans avoir à manipuler l'instrument physique.</li>
+<li><strong>Notes tombantes :</strong> Permet d'afficher ou de masquer les notes tombantes. Activé par défaut pour permettre la visualisation.</li>
+</ul>
+<h3 id="mode-dexecution">Mode d'exécution</h3>
+<p>Ce sous-menu définit le comportement de la partition défilante :</p>
+<ul>
+<li><strong>Mode Libre :</strong> C'est le mode standard. La musique défile au rythme défini par le morceau. C'est à vous de suivre la cadence.</li>
+<li><strong>Mode Attente :</strong> Le logiciel suspend le défilement tant que vous n'avez pas joué la note attendue sur l'instrument. C'est le mode idéal pour apprendre un morceau complexe à votre propre rythme.</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">Astuce</p>
+<p>Vous pouvez changer de mode d'exécution à n'importe quel moment, même pendant que la musique défile, pour vous aider sur un passage particulièrement difficile.</p>
+</div>
+<h3 id="editer">Éditer</h3>
+<p>Ce menu transforme PolyOrgueStudio en un véritable outil de création. Il permet de modifier la partition existante ou d'en créer une nouvelle de toutes pièces.</p>
+<ul>
+<li>Pour apprendre à manipuler vos notes, utiliser l'enregistrement en direct ou nettoyer votre projet, consultez la <a href="Widgets/MusicEditor.html">Documentation de l'Éditeur de Musique</a>.</li>
+</ul>
+<hr />
+<h2 id="vues">Vues</h2>
+<p>Le menu Vues vous permet de personnaliser l'interface de <strong>PolyOrgueStudio</strong> en affichant ou en masquant des éléments spécifiques. C'est l'outil idéal pour simplifier l'affichage et se concentrer uniquement sur les fonctions dont vous avez besoin.</p>
+<h3 id="panneau-gauche-controles-sonores">Panneau Gauche (Contrôles sonores)</h3>
+<p>Gère l'affichage des réglages audio.</p>
+<ul>
+<li><strong>Afficher tout le panneau :</strong> Affiche/Masque l'intégralité du bloc gauche. (<strong>Raccourci :</strong> <code>Ctrl + L</code>)</li>
+<li><strong>Sections individuelles :</strong> Vous pouvez choisir d'afficher spécifiquement la section <strong>Volume</strong> ou les <strong>Contrôles (Sliders)</strong> de performance.</li>
+</ul>
+<h3 id="panneau-milieu-visualisation">Panneau Milieu (Visualisation)</h3>
+<p>Gère le cœur visuel du logiciel.</p>
+<ul>
+<li><strong>Afficher tout le panneau :</strong> (<strong>Raccourci :</strong> <code>Ctrl + M</code>)</li>
+<li><strong>Notes défilantes :</strong> Affiche/Masque la cascade de notes qui tombent.</li>
+<li><strong>Visualisation des notes :</strong> Affiche/Masque le retour visuel des touches pressées en bas de l'écran.</li>
+</ul>
+<h3 id="panneau-droit-configuration">Panneau Droit (Configuration)</h3>
+<p>Gère les outils d'édition et de réglage fin.</p>
+<ul>
+<li><strong>Afficher tout le panneau :</strong> (<strong>Raccourci :</strong> <code>Ctrl + R</code>)</li>
+<li><strong>Configuration du Mapping :</strong> Affiche/Masque les réglages d'attribution des touches.</li>
+<li><strong>Sélection Pré-réglages :</strong> Affiche/Masque les réglages enregistrés.</li>
+<li><strong>Générateur d'accords :</strong> Affiche/Masque l'outil d'aide à la création d'accords.</li>
+</ul>
+<hr />
+<h2 id="aide">Aide</h2>
+<p>Le menu Aide est là pour vous accompagner si vous avez un doute ou si vous souhaitez en savoir plus sur le projet.</p>
+<h3 id="documentation">Documentation</h3>
+<p>Ouvre le présent manuel d'utilisation (celui que vous lisez actuellement).
+* <strong>Raccourci clavier :</strong> <code>F1</code></p>
+<h3 id="a-propos-de-polyorguestudio">À propos de PolyOrgueStudio</h3>
+<p>Affiche les informations sur la version du logiciel, les auteurs et la raison d'existence de ce projet.</p>
+<hr />
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="index.html" class="btn btn-neutral float-left" title="Accueil"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="leftpanel.html" class="btn btn-neutral float-right" title="Panneau de gauche">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="index.html" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="leftpanel.html" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

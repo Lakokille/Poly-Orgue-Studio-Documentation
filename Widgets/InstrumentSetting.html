@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>🎹 Édition des Instruments (Paramètres) - PolyOrgue Studio Documentation</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "\ud83c\udfb9 \u00c9dition des Instruments (Param\u00e8tres)";
+        var mkdocs_page_input_path = "Widgets\\InstrumentSetting.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../index.html" class="icon icon-home"> PolyOrgue Studio Documentation
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../index.html">Accueil</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../menubar.html">Barre de menu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../leftpanel.html">Panneau de gauche</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../middlepanel.html">Panneau du milieu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../rightpanel.html">Panneau de droite</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../expertdoc.html">Documentation supplémentaire</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../about.html">À propos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../changelog.html">Journal de modifications</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">PolyOrgue Studio Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">🎹 Édition des Instruments (Paramètres)</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="edition-des-instruments-parametres">🎹 Édition des Instruments (Paramètres)</h1>
+<p>La fenêtre <strong>Paramètres de l'instrument</strong> est le laboratoire sonore de <strong>PolyOrgueStudio</strong>. C'est ici que vous pouvez sculpter le son en profondeur.</p>
+<hr />
+<h3 id="informations">📝 Informations</h3>
+<ul>
+<li><strong>Nom de l'instrument :</strong> Permet de renommer l'instrument pour le retrouver facilement dans votre bibliothèque (ex: <em>Piano Acoustique</em>, <em>Synthé Basse</em>, etc.).</li>
+</ul>
+<h3 id="timbre-effets">Timbre &amp; Effets</h3>
+<p>Cette section gère la texture globale du son et sa qualité de rendu.</p>
+<ul>
+<li><strong>Detuning (Désaccordage) :</strong> Cochez cette case pour activer un léger désaccordage intentionnel (les sinusoïdes ne sont plus des multiple parfait de la fondamentale) . Cela crée un effet de "Chorus" naturel qui rend le son plus riche, plus large et plus chaud (très utilisé pour les synthétiseurs ou les sons de type orgue).</li>
+<li><strong>Format :</strong> Définit la résolution audio de l'instrument (8 bits, 16 bits, default = 32 bits).</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">Information sur le Format</p>
+<p>Le moteur audio utilise une technique d'échantillonnage dynamique. Le passage à un format 16 bits ou 8 bits agit comme un léger <em>bitcrushing</em> : cela réduit la charge de calcul sans que la perte de qualité sonore ne soit véritablement perceptible, préservant ainsi toute la puissance de votre instrument.</p>
+</div>
+<hr />
+<h3 id="enveloppe-dynamique">Enveloppe Dynamique</h3>
+<p>L'enveloppe détermine comment le volume de la note évolue dans le temps, depuis le moment où le faisceau laser est coupé jusqu'à ce que le son s'éteigne.</p>
+<ul>
+<li><strong>Attaque (en ms) :</strong> Le temps que met le son pour atteindre son volume maximum. <ul>
+<li><em>Exemple :</em> Une attaque de 15 ms est percutante (comme un piano). Une attaque de 500 ms créera un son qui monte progressivement (comme un violon).</li>
+</ul>
+</li>
+<li><strong>Release (Relâchement, en ms) :</strong> Le temps que met le son pour disparaître complètement une fois que le faisceau laser est rétabli.</li>
+<li><strong>Sustain Infini :</strong> Si coché, le son continuera de jouer de manière ininterrompue tant que le laser est coupé (idéal pour les orgues).</li>
+<li><strong>Durée du Sustain :</strong> Si le sustain n'est pas infini, ce paramètre définit au bout de combien de temps la note commencera à s'estomper d'elle-même, même si vous maintenez la touche virtuelle.</li>
+</ul>
+<hr />
+<h3 id="editeur-dharmoniques-synthese-additive">🎼 Éditeur d'Harmoniques (Synthèse Additive)</h3>
+<p>C'est le cœur de la création sonore de PolyOrgueStudio. Au lieu d'utiliser des sons pré-enregistrés, le logiciel vous permet de construire le son en empilant des fréquences (les harmoniques).</p>
+<ul>
+<li><strong>Harmonique 1 (La Fondamentale) :</strong> C'est la note de base que vous jouez. Son volume est généralement le plus élevé.</li>
+<li><strong>Harmoniques 2, 3, 4... :</strong> Ce sont des fréquences multiples de la fondamentale qui s'ajoutent par-dessus. C'est le dosage de ces harmoniques qui donne sa "couleur" à l'instrument.<ul>
+<li><em>Un son avec peu d'harmoniques</em> sera doux et rond (comme une flûte).</li>
+<li><em>Un son avec beaucoup d'harmoniques</em> sera brillant et complexe (comme un clavecin ou un piano).</li>
+</ul>
+</li>
+<li><strong>Boutons <code>+</code> et <code>-</code> :</strong> Permettent d'ajouter ou de retirer des couches d'harmoniques pour complexifier ou simplifier votre son.</li>
+<li><strong>Réglage du volume :</strong> Chaque harmonique peut être ajustée entre <code>0.0</code> (silence) et <code>1.0</code> (volume maximum).</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Limites techniques</p>
+<p>Pour des raisons d'optimisation des performances du moteur audio :</p>
+<ul>
+<li><strong>Nombre maximum :</strong> Vous êtes limité à un maximum de <strong>8 harmoniques</strong> (sinusoïdes) simultanées par instrument.</li>
+<li><strong>Seuil de détection :</strong> Le volume minimum pris en compte est de <strong>0.02</strong>. Toute valeur réglée en dessous de ce seuil sera considérée comme totalement nulle, et l'harmonique correspondante ne sera pas calculée ni jouée par le processeur.</li>
+</ul>
+</div>
+<div class="admonition success">
+<p class="admonition-title">Valider vos modifications</p>
+<p>Une fois vos réglages terminés, n'oubliez pas de cliquer sur le bouton bleu <strong>Appliquer</strong> en bas de la fenêtre pour que les changements soient pris en compte par le moteur audio en temps réel.</p>
+</div>
+              
+            </div>
+          </div><footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
