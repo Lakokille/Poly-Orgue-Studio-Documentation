@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>🎹 Configuration des notes de la touche - PolyOrgue Studio Documentation</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "\ud83c\udfb9 Configuration des notes de la touche";
+        var mkdocs_page_input_path = "Widgets\\notesdialog.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../index.html" class="icon icon-home"> PolyOrgue Studio Documentation
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../index.html">Accueil</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../menubar.html">Barre de menu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../leftpanel.html">Panneau de gauche</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../middlepanel.html">Panneau du milieu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../rightpanel.html">Panneau de droite</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../expertdoc.html">Documentation supplémentaire</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../about.html">À propos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../changelog.html">Journal de modifications</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">PolyOrgue Studio Documentation</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../index.html" class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">🎹 Configuration des notes de la touche</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="configuration-des-notes-de-la-touche">🎹 Configuration des notes de la touche</h1>
+<p>Cette fenêtre s'ouvre lorsque vous cliquez sur le bouton <code>...</code> dans le panneau de <strong>Configuration du Mapping</strong>. Elle vous permet de définir précisément quelle(s) note(s) sera(ont) déclenchée(s) lorsqu'un faisceau laser spécifique est coupé.</p>
+<p>La configuration est divisée en deux onglets pour s'adapter à vos besoins : une approche visuelle et une approche technique.</p>
+<hr />
+<h3 id="onglet-1-clavier-piano-methode-visuelle">🎹 Onglet 1 : Clavier Piano (Méthode visuelle)</h3>
+<p>Cet onglet est la méthode la plus simple et intuitive pour assigner des notes, en utilisant une représentation classique de clavier.</p>
+<ul>
+<li><strong>Sélection interactive :</strong> Cliquez simplement sur une touche du piano virtuel (blanche ou noire) pour l'ajouter à votre liste. Le nom de la note et son octave (ex: <em>Do 3</em>, <em>La 4</em>) sont inscrits directement sur les touches pour vous repérer facilement.</li>
+<li><strong>Navigation :</strong> Utilisez la barre de défilement horizontale située sous le clavier pour naviguer à travers les différentes octaves, des graves vers les aigus.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Création d'accords</p>
+<p>Vous n'êtes pas limité à une seule note par touche physique. Vous pouvez cliquer sur plusieurs touches du piano virtuel. Toutes les notes sélectionnées seront jouées simultanément lorsque vous activerez votre faisceau laser, formant ainsi un accord complexe d'un seul geste. <strong>(Nombre maximal de notes par touches: 6)</strong></p>
+</div>
+<hr />
+<h3 id="onglet-2-parametres-avances-methode-manuelle">⚙️ Onglet 2 : Paramètres Avancés (Méthode manuelle)</h3>
+<p>Cet onglet est destiné aux utilisateurs avancés qui souhaitent sortir du système de notes standard (gamme tempérée) ou explorer la microtonalité.</p>
+<ul>
+<li><strong>Nom de la note :</strong> Un champ texte libre pour donner un nom personnalisé à votre note (ex: <em>Do 4</em>, ou <em>Ma Note Spéciale</em>).</li>
+<li><strong>Fréquence exacte :</strong> Permet de définir manuellement la fréquence sonore en Hertz (Hz), avec une précision au centième près. </li>
+<li><strong>Ajouter :</strong> Une fois les champs remplis, cliquez sur le bouton <strong>Ajouter cette note manuellement</strong> pour l'intégrer à votre sélection.</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">Changement de diapason</p>
+<p>L'onglet avancé est parfait si vous souhaitez accorder votre instrument sur un diapason différent du standard industriel (La = 440 Hz). Vous pouvez par exemple configurer précisément vos touches pour jouer en 432 Hz.</p>
+</div>
+<hr />
+<h3 id="gestion-des-notes-assignees-panneau-de-droite">📋 Gestion des notes assignées (Panneau de droite)</h3>
+<p>Quelle que soit la méthode choisie, les notes que vous ajoutez apparaissent dans la liste <strong>Notes assignées</strong> sur la droite de la fenêtre. Chaque ligne affiche le nom de la note et sa fréquence correspondante.</p>
+<ul>
+<li><strong>Retirer la sélection :</strong> Cliquez sur une note spécifique dans la liste pour la mettre en surbrillance, puis utilisez ce bouton pour la supprimer de l'assignation.</li>
+<li><strong>Tout supprimer (Rouge) :</strong> Vide intégralement la liste des notes assignées pour repartir de zéro.</li>
+<li><strong>Boutons de validation :</strong><ul>
+<li><strong>OK :</strong> Sauvegarde votre configuration et ferme la fenêtre.</li>
+<li><strong>Cancel (Annuler) :</strong> Ferme la fenêtre sans appliquer vos dernières modifications.</li>
+</ul>
+</li>
+</ul>
+              
+            </div>
+          </div><footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+site_name: PolyOrgue Studio Documentation
+
+nav:
+  - Accueil: index.md
+  - Barre de menu: menubar.md
+  - Panneau de gauche: leftpanel.md
+  - Panneau du milieu: middlepanel.md
+  - Panneau de droite: rightpanel.md
+  - Documentation supplémentaire: expertdoc.md
+  - À propos: about.md
+  - Journal de modifications: changelog.md
+
+theme: readthedocs
+
+site_url: ""
+
+use_directory_urls: false
+
+plugins: []
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details # Optionnel : pour avoir des blocs repliables
+  - pymdownx.superfences # Recommandé pour le code dans les blocs
